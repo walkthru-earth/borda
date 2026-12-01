@@ -16,41 +16,41 @@
  "schema_version": 1,
  "pipeline_version": "0.1.0",
  "parquet_format": "2.6",
- "generated_at": "2026-11-01T10:34:14Z",
- "exported_at": "2026-11-01T10:50:53Z",
- "products": 36533,
- "offers_total": 289929,
+ "generated_at": "2026-12-01T21:20:25Z",
+ "exported_at": "2026-12-01T21:42:15Z",
+ "products": 37354,
+ "offers_total": 323345,
  "groups": {
-  "3d-printing-cnc": 1288,
-  "connectors-cables": 2524,
-  "dev-boards": 996,
-  "displays-leds": 1350,
-  "microcontrollers-ics": 1840,
-  "motors-drivers": 1997,
-  "other": 4088,
-  "passive-components": 5003,
-  "power": 5291,
-  "prototyping": 1102,
-  "robotics-kits": 728,
-  "semiconductors": 2979,
-  "sensors": 2214,
-  "tools-instruments": 4389,
-  "wireless-iot": 744
+  "3d-printing-cnc": 1292,
+  "connectors-cables": 2578,
+  "dev-boards": 1018,
+  "displays-leds": 1381,
+  "microcontrollers-ics": 1852,
+  "motors-drivers": 2031,
+  "other": 4132,
+  "passive-components": 5195,
+  "power": 5497,
+  "prototyping": 1110,
+  "robotics-kits": 747,
+  "semiconductors": 2998,
+  "sensors": 2281,
+  "tools-instruments": 4480,
+  "wireless-iot": 762
  },
  "files": {
   "catalog.parquet": {
-   "sha256": "d3d7e0838cb6d4dd4b502709db56d044d89f63833b8de45691a4c0ed477b43ef",
-   "bytes": 8565651,
-   "footer": 90071,
-   "rows": 36533,
-   "row_groups": 18
+   "sha256": "2e7c07575b0e63de7212869ce08ed151ca7f4f0b875103804896a7ca1415b42a",
+   "bytes": 8765475,
+   "footer": 96064,
+   "rows": 37354,
+   "row_groups": 19
   },
   "embeddings.parquet": {
-   "sha256": "1a833f4beaeb9280490cd3da35692a02ad1e3e98e5b56d49072feb63a7f97b6b",
-   "bytes": 9380674,
-   "footer": 11580,
-   "rows": 36533,
-   "row_groups": 9
+   "sha256": "56336c9c787625dd758ffd3324ae051abd137843f9bd04e3ecdb91f7f23920f4",
+   "bytes": 9594499,
+   "footer": 12827,
+   "rows": 37354,
+   "row_groups": 10
   },
   "enrichment.parquet": {
    "sha256": "1c98a2932785a515111bb772540c78305ce8175d0a53043c3bc97dd5e22efbd3",
@@ -60,17 +60,17 @@
    "row_groups": 1
   },
   "listings.parquet": {
-   "sha256": "f0afee36d286078380414c83bbad1d83631750595d4f66a7f8b2fc4eed040915",
-   "bytes": 11887254,
-   "footer": 151014,
-   "rows": 42401,
-   "row_groups": 42
+   "sha256": "9da1a9c737df9fca94c18adfbb5e86cb6ce2dd8133374691338614af9648abba",
+   "bytes": 12100742,
+   "footer": 145077,
+   "rows": 43308,
+   "row_groups": 43
   },
-  "offers/year=2026/month=11/20261101T103414Z.parquet": {
-   "sha256": "83e38b7dda33dfc6dae7e5fbb4c002308b9577ff76a9e64ec569e5f7b60de289",
-   "bytes": 2449279,
-   "footer": 12650,
-   "rows": 36151,
+  "offers/year=2026/month=12/20261201T212025Z.parquet": {
+   "sha256": "39c7422edee706c7123ff8d269f1a10d9f55ec16e2f579a9b92539acf62ed7ff",
+   "bytes": 2307040,
+   "footer": 12549,
+   "rows": 33416,
    "row_groups": 5
   },
   "redirects.parquet": {
@@ -81,23 +81,23 @@
    "row_groups": 1
   },
   "series.parquet": {
-   "sha256": "5db72d3b3989eaf05ebace35449e9dd8f5275d40ae94171ebd8a2775f0d28ddb",
-   "bytes": 1873875,
-   "footer": 76722,
-   "rows": 289744,
-   "row_groups": 71
+   "sha256": "de1e5ed6627b0932c4f2167d207db3437fc4dd758657aa0a81ab3402341521d0",
+   "bytes": 1997314,
+   "footer": 84686,
+   "rows": 323132,
+   "row_groups": 79
   },
   "stats.parquet": {
-   "sha256": "80a644704be05106f55b7a0a27f4a5201e896956ab3899967c09131c9affe69a",
-   "bytes": 3266227,
-   "footer": 46498,
-   "rows": 36247,
-   "row_groups": 18
+   "sha256": "7b331bb55911bc6fd7ceddfc4616836acaaac3444e55e40917732f09ef70211b",
+   "bytes": 3334551,
+   "footer": 48844,
+   "rows": 36994,
+   "row_groups": 19
   },
-  "store_runs/year=2026/month=11/20261101T103414Z.parquet": {
-   "sha256": "e5fa380d533026d02fdfdfbfadfa6595b09464e055bdbe8ea425ec40ffcb7f19",
-   "bytes": 4232,
-   "footer": 2128,
+  "store_runs/year=2026/month=12/20261201T212025Z.parquet": {
+   "sha256": "a9ca772e6330d96ed20ec6a023ea65de52db56aa536914165878f1e220b359e1",
+   "bytes": 4382,
+   "footer": 2133,
    "rows": 20,
    "row_groups": 1
   }
@@ -232,6 +232,16 @@
    "new_products": 1779,
    "stores_ok": 11,
    "stores_failed": 0
+  },
+  {
+   "run_id": "20261201T212025Z",
+   "ts": "2026-12-01T21:20:25Z",
+   "digest": "ed54c0586c80cc7c",
+   "products": 37354,
+   "offers": 33416,
+   "new_products": 821,
+   "stores_ok": 10,
+   "stores_failed": 1
   }
  ]
 }
